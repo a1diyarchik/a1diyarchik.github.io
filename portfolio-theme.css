@@ -1863,3 +1863,10 @@ body {
 #contact .section-description {
     color: #F5DABF;
 }
+/* FINAL CONTACT COLOR FIX */
+
+section#contact .section-label,
+section#contact .section-title,
+section#contact .section-description {
+    color: #F5DABF !important;
+}
