@@ -118,6 +118,7 @@ const revealElements = document.querySelectorAll(`
     .project-card,
     .skill-card,
     .education-card,
+    .academic-card,
     .contact-card
 `);
 
