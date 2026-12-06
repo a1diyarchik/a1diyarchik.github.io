@@ -1,0 +1,27 @@
+/* Portfolio language selector */
+#portfolio-language {
+    flex: 0 0 auto;
+    max-width: 125px;
+    padding: 8px 10px;
+    border: 1px solid #F5DABF;
+    border-radius: 8px;
+    background: #0F3D3A;
+    color: #F5DABF;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+#portfolio-language:focus-visible {
+    outline: 2px solid #F5DABF;
+    outline-offset: 3px;
+}
+@media (min-width: 769px) {
+    .navbar { gap: 14px; }
+    .navbar .nav-links { margin-left: auto; gap: clamp(8px, 1.4vw, 24px); }
+}
+@media (max-width: 768px) {
+    .navbar { gap: 12px; }
+    .navbar .logo { margin-right: auto; }
+    #portfolio-language { order: 1; }
+    .navbar .menu-toggle { order: 2; }
+}

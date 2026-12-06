@@ -1913,3 +1913,123 @@ section#contact .section-description {
         grid-template-columns: 1fr;
     }
 }
+
+/* =========================================
+   CV DOWNLOAD BUTTON
+========================================= */
+
+.btn-cv {
+    background-color: var(--bordo);
+    color: var(--cream) !important;
+    border: 1px solid var(--cream);
+    transition: all 0.3s ease;
+}
+
+.btn-cv:hover {
+    background-color: var(--green);
+    color: var(--cream) !important;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================================
+   CONTACT SECTION
+========================================= */
+
+#contact .contact-links {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+#contact .contact-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    min-width: 0;
+    padding: 28px;
+    background: var(--cream);
+    border: 1px solid var(--cream);
+    border-radius: 20px;
+    color: var(--green);
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
+}
+
+#contact .contact-card h3 {
+    color: var(--bordo);
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+#contact .contact-card p {
+    color: var(--green);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+#contact .contact-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--cream);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* CV CARD */
+
+#contact .cv-card {
+    grid-column: auto;
+}
+
+.cv-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: auto;
+    padding-top: 18px;
+    margin-bottom: 15px;
+}
+
+.cv-buttons .btn {
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.cv-note {
+    font-size: 12px;
+    color: var(--green);
+}
+
+/* =========================================
+   RESPONSIVE CONTACT SECTION
+========================================= */
+
+@media (max-width: 1000px) {
+
+    #contact .contact-links {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #contact .cv-card {
+        grid-column: 1 / -1;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    #contact .contact-links {
+        grid-template-columns: 1fr;
+    }
+
+    #contact .cv-card {
+        grid-column: auto;
+    }
+
+    #contact .contact-card {
+        padding: 24px;
+    }
+
+}
