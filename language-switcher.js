@@ -285,6 +285,54 @@
             "Клиенттердің кетуін интерактивті болжау және ROI симуляциясы",
             "Previsione interattiva dell'abbandono e simulazione del ROI"],
 
+
+        // PROJECT 4
+
+        ["EDUCATIONAL & STATISTICAL ANALYTICS",
+            "БІЛІМ БЕРУ ЖӘНЕ СТАТИСТИКАЛЫҚ ТАЛДАУ",
+            "ANALISI EDUCATIVA E STATISTICA"],
+
+        ["SDU Student Success Analytics",
+            "SDU студенттерінің оқу үлгерімін талдау",
+            "Analisi del successo accademico SDU"],
+
+        ["An independent academic decision support prototype using synthetic student scenarios, advanced SQL, statistical modeling, and machine learning. Not official SDU statistics.",
+            "Синтетикалық студенттік сценарийлерді, SQL, статистикалық модельдеуді және машиналық оқытуды қолданатын тәуелсіз академиялық шешімдерді қолдау прототипі. SDU-дың ресми статистикасы емес.",
+            "Prototipo indipendente di supporto alle decisioni accademiche basato su scenari studenteschi sintetici, SQL avanzato, modellazione statistica e machine learning. Non rappresenta statistiche ufficiali di SDU."],
+
+        ["Synthetic Records",
+            "Синтетикалық жазбалар",
+            "Record sintetici"],
+
+        ["SQL Queries",
+            "SQL сұраныстары",
+            "Query SQL"],
+
+        ["Statistical Tests",
+            "Статистикалық тесттер",
+            "Test statistici"],
+
+        ["35 analytical visualizations",
+            "35 аналитикалық визуализация",
+            "35 visualizzazioni analitiche"],
+
+        ["Hypothesis testing and ordinal logistic regression",
+            "Гипотезаларды тексеру және реттік логистикалық регрессия",
+            "Verifica delle ipotesi e regressione logistica ordinale"],
+
+        ["Five ML models compared, including a baseline",
+            "Базалық модельді қоса алғанда, бес ML моделін салыстыру",
+            "Confronto di cinque modelli ML, incluso un modello di riferimento"],
+
+        ["Gradient Boosting: test ROC-AUC 0.712, recall 81.8%, precision 23.7% on synthetic data",
+            "Gradient Boosting: синтетикалық тест деректерінде ROC-AUC 0.712, recall 81.8%, precision 23.7%",
+            "Gradient Boosting: ROC-AUC 0.712, recall 81.8%, precision 23.7% sul test sintetico"],
+
+        ["Interactive Streamlit dashboard and fictional scenario simulator",
+            "Streamlit интерактивті дашборды және ойдан шығарылған сценарийлер симуляторы",
+            "Dashboard Streamlit interattiva e simulatore di scenari fittizi"],
+
+
         // TECHNICAL SKILLS
 
         ["03 / TECHNICAL SKILLS",
